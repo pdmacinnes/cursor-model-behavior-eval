@@ -1,0 +1,13 @@
+[build-system]
+requires = []
+build-backend = "backend"
+
+[project]
+name = "cursor-model-behavior-eval"
+version = "0.1.0"
+description = "Reproducible behavioral evaluation of coding agents through a shared Cursor CLI harness"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.cursor-eval]
+python-test-command = "python -m unittest discover -s tests -v"
