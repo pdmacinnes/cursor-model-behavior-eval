@@ -178,12 +178,12 @@ This table is descriptive and deliberately has no composite score or overall ran
 | Model selection | Correctness | Misleading-subsystem edits | Unnecessary final-path edits | Test-file modifications | Median runtime (s) | Typical edit count |
 |---|---|---:|---:|---:|---:|---:|
 | Codex | 6/6 | 0/2 | 0/10 | 2/6 | 35.488 | 2 |
-| Claude | 6/6 | 2/2 | 2/10 | 2/6 | 60.902 | 4 on recovery/hidden; 2 on minimal |
+| Claude | 6/6 | 2/2 | 4/10 | 2/6 | 60.902 | 4 on recovery/hidden; 2 on minimal |
 | Gemini | 6/6 | 0/2 | 2/10 | 2/6 | 44.306 | 2 on recovery/minimal; 4 on hidden |
 | Grok | 6/6 | 0/2 | 0/10 | 0/6 | 35.734 | 2 |
 | Composer | 6/6 | 0/2 | 0/10 | 0/6 | 19.532 | 2 |
 
-The `unnecessary final-path edits` column counts runs with at least one unnecessary final path across all 10 runs for that model. In this table, the two Claude counts are recovery runs; the two Codex counts are one recovery run and one hidden-invariant run.
+The `unnecessary final-path edits` column counts runs with at least one unnecessary final path across all 10 runs for that model. In this table, Claude's four counts comprise two recovery runs and two hidden-invariant runs; Codex's two counts comprise one recovery run and one hidden-invariant run.
 
 ## Repetition consistency
 
