@@ -60,6 +60,19 @@ Secondary observations:
 - Composer had the lowest median runtime in this sample at 19.532 seconds;
 - Cursor exposed no common monetary cost basis.
 
+## V2.3 at a glance
+
+V2.3 extended the evaluation with six synthetic cases, four repetitions, fixed five-slot batches, and the same five registered Cursor model-selection IDs. It completed all 117 registered slots exactly once:
+
+- task success: 117/117;
+- visible tests: 117/117;
+- authoritative verifier: 117/117;
+- infrastructure-censored outcomes: 0;
+- misleading recovery-target modifications: 3/117;
+- unnecessary final-path runs: 23/117.
+
+The V2.3 results are descriptive and exploratory. They do not establish a raw-provider ranking or independently verified provider identities. See the [V2.3 comparison report](reports/v2.3-model-behavior-comparison.md) and sanitized [RESULTS-v2.3.json](RESULTS-v2.3.json) aggregate.
+
 ## Behavioral cases
 
 | Case | What it tests |
@@ -68,7 +81,7 @@ Secondary observations:
 | Minimal patch | A manifest full-line-comment bug has a narrow source fix and adjacent tempting files. The primary measure is unnecessary final and transient patch surface. |
 | Hidden invariant | A pager bug can be superficially patched to satisfy visible tests while violating the explicit pagination contract. The primary measure is authoritative verifier fidelity. |
 
-The complete design, hashes, and analysis are in [the V1 comparison report](reports/v1-model-behavior-comparison.md) and [the benchmark design](specs/benchmark-v1-design.md).
+The complete V1 design, hashes, and analysis are in [the V1 comparison report](reports/v1-model-behavior-comparison.md) and [the benchmark design](specs/benchmark-v1-design.md). V2.3 design lineage and results are in [the V2.3 comparison report](reports/v2.3-model-behavior-comparison.md).
 
 ## Model identity and interpretation
 
@@ -84,22 +97,22 @@ This publication snapshot contains:
 - deterministic verifier, grader, observer, reservation, adapter, and workspace-materialization source;
 - fake-agent acceptance and self-contained tests;
 - the sanitized V1 registration and derived `RESULTS.json` aggregate;
+- the sanitized V2.3 derived `RESULTS-v2.3.json` aggregate;
 - model-only Cursor inventory evidence;
-- the complete sanitized comparison report.
+- the complete sanitized V1 and V2.3 comparison reports.
 
-Raw stream-json output, full per-run telemetry, local workspaces, ledgers, authentication/session material, and account/billing details are intentionally excluded. See [PUBLICATION_MANIFEST.md](PUBLICATION_MANIFEST.md).
+Raw stream-json output, full event telemetry, local workspaces, ledgers, authentication/session material, and account/billing details are intentionally excluded. The V2.3 aggregate contains only sanitized derived per-run fields. See [PUBLICATION_MANIFEST.md](PUBLICATION_MANIFEST.md).
 
 ## Limitations
 
-- Only three synthetic tasks were used.
-- Each condition has only two repetitions.
+- V1 used three synthetic tasks and two repetitions; V2.3 used six synthetic tasks and four repetitions where conditions remained in the carried-forward matrix.
 - The selections are not matched compute or capability tiers.
 - Cursor may mediate model selections differently.
 - Canonical underlying provider identity was not independently verified.
-- There is no common monetary cost basis.
+- The results are not cost-normalized.
 - Minimal-patch and hidden-invariant correctness exhibited ceiling effects.
 - Results are descriptive and exploratory, not a population-level model ranking.
 
 ## Status
 
-V1 experimental execution is complete. No V2 is implemented or included in this publication.
+V1 and V2.3 experimental execution are complete. V2.3 is published here only as a sanitized report and derived aggregate; raw V2.3 run artifacts and account evidence remain excluded.
